@@ -1,0 +1,14 @@
+{
+  "figure": "Figure4_Controlled_Reference_Model_Global_Envelopes",
+  "status": "rendered from controlled reference ensembles",
+  "png": "results/figures/manuscript/Figure4_Controlled_Reference_Model_Global_Envelopes.png",
+  "panel_data": "results/figures/data/Figure4_Controlled_Reference_Model_Global_Envelopes_panel_data.csv",
+  "png_sha256": "43c08b0bdc2c5b563fd70401e0d55dc1c19e4940748926aeaf0f446f95733e08",
+  "panel_data_sha256": "d48936eceda1109fcc50fe8efe65fda4632de34f5d84c0cc26d0694a56f82b5e",
+  "source_hashes": {
+    "results/controlled/single_realization/full_all_12_seed_42/clustered_colocated_curves.npz": "401fb96fcda53f8dedaee0430a5cfc898e127512fee994c37d8d12ec5b58d694",
+    "results/controlled/single_realization/full_all_12_seed_42/separated_curves.npz": "1ee8d51cb4ae084ec4016eae2c10364fb38af98361f7666944aeb1bd4ef36f7e"
+  },
+  "inference_source": "analysis/brainstem_patterns/reference_checks.py",
+  "renderer": "analysis/scripts/render_reference_model_global_envelopes.py"
+}

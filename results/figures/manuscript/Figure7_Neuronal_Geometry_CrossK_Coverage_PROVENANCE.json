@@ -1,0 +1,31 @@
+{
+  "figure": "Figure7_Neuronal_Geometry_CrossK_Coverage",
+  "status": "rendered from computed coordinates, curves, and pairwise inference",
+  "png": "results/figures/manuscript/Figure7_Neuronal_Geometry_CrossK_Coverage.png",
+  "png_sha256": "c21c51ebf42a3480aaa540bb137f7076a480209137ccd81339a6ecd0b3e19ec5",
+  "numeric_sources": {
+    "coordinates": {
+      "path": "results/figures/panels/observed_soma_coordinates.csv",
+      "sha256": "274c21f68d26d3c0daa73bf6e9e6fe09437461c354cdf16cafd9440429f705dd"
+    },
+    "curves": {
+      "path": "results/figures/panels/directional_coverage.csv",
+      "sha256": "789ee08b9ffd711042cfa87749717fb9593711fbe7aa47d9e14c43a90fa2b913"
+    },
+    "screen": {
+      "path": "results/neuronal/inference/pairwise/all_pairs_inference_v2_M999.csv",
+      "sha256": "6ae3db277e2d767e40dc2506c2f1e602d324cd3ffca610b3446d7811e4c808f1"
+    }
+  },
+  "upstream_sources": {
+    "neurons": {
+      "path": "data/medullary_neurons_with_cluster_labels.csv",
+      "sha256": "b268c002118effca1557ce04620dc13c4b6243304768bd5a708fb30c164fe2c2"
+    },
+    "curve_archive": {
+      "path": "results/neuronal/inference/arrays/all_pairs_curves_envelopes_v2_M999.npz",
+      "sha256": "6d04fc5107f9c94a87b0cd43d8fe921b32f0f9df1a3db07c994a6ba6363dd197"
+    }
+  },
+  "renderer": "analysis/scripts/render_observed_pair_interpretation.py"
+}

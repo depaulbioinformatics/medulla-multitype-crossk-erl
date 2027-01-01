@@ -1,0 +1,13 @@
+configuration,n_A,n_B,max_observed_reconstruction_error,max_increment_identity_error,centered_strict_zero_crossings,shift_mean_strict_zero_crossings,radii_with_different_centered_and_shift_mean_signs,largest_centered_rise_left_radius,largest_centered_rise_right_radius,interpretation
+strong_overlap,80,80,0.0,8.526512829121202e-14,0,0,0,1.0,1.125,Exact accounting; geometry and null significance require separate evaluation
+separated,80,80,0.0,0.0,0,0,0,0.125,0.25,Exact accounting; geometry and null significance require separate evaluation
+independent,80,80,7.105427357601002e-15,6.217248937900877e-15,2,2,0,2.125,2.25,Exact accounting; geometry and null significance require separate evaluation
+partial_overlap,80,80,0.0,8.526512829121202e-14,0,0,0,1.0,1.125,Exact accounting; geometry and null significance require separate evaluation
+clustered_colocated,80,80,0.0,8.526512829121202e-14,0,0,0,1.125,1.25,Exact accounting; geometry and null significance require separate evaluation
+clustered_independent,80,80,0.0,0.0,0,0,0,0.125,0.25,Exact accounting; geometry and null significance require separate evaluation
+center_and_shell,80,80,0.0,4.263256414560601e-14,1,1,0,2.375,2.5,Exact accounting; geometry and null significance require separate evaluation
+unequal_spread,80,80,0.0,8.526512829121202e-14,0,0,0,1.625,1.75,Exact accounting; geometry and null significance require separate evaluation
+multilobe_between,80,80,0.0,8.526512829121202e-14,0,0,0,1.875,2.0,Exact accounting; geometry and null significance require separate evaluation
+multilobe_in_one_lobe,80,80,0.0,4.263256414560601e-14,0,0,0,0.625,0.75,Exact accounting; geometry and null significance require separate evaluation
+multilobe_beside,80,80,0.0,4.263256414560601e-14,1,1,0,2.375,2.5,Exact accounting; geometry and null significance require separate evaluation
+multilobe_separated,80,80,0.0,0.0,0,0,0,0.125,0.25,Exact accounting; geometry and null significance require separate evaluation

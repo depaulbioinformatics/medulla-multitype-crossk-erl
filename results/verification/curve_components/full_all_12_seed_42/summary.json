@@ -1,0 +1,8 @@
+{
+  "source_controlled_run": "results/controlled/single_realization/full_all_12_seed_42",
+  "cases": 12,
+  "adjacent_radius_intervals": 228,
+  "maximum_algebraic_error": 8.526512829121202e-14,
+  "identity_passed": true,
+  "status": "Exact curve accounting; geometric interpretation remains under review"
+}

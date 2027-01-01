@@ -1,0 +1,28 @@
+{
+  "status": "completed independent-realization comparison",
+  "generator_seeds": [
+    1000,
+    1199
+  ],
+  "independent_realizations_per_configuration": 200,
+  "configurations": [
+    "independent",
+    "clustered_colocated",
+    "separated"
+  ],
+  "n_points_per_population": 80,
+  "randomizations_per_model": 199,
+  "edge_samples": 200,
+  "radius_count": 20,
+  "spatial_units": "synthetic generator units",
+  "scope": "Generator-specific decision frequencies; not tissue-null calibration or donor-level inference",
+  "realization_results_sha256": "c7a371ed7a224c006cc2e61fca65caac0ff8ce50af9bbb79098ebb427709aa68",
+  "summary_table_sha256": "956696e1b0237ac6f74bc1bb1713c1587eb3e92ef87a632a782d1d48682b5a97",
+  "source_sha256": {
+    "analysis/brainstem_patterns/toys.py": "ff96c5f34e300407370a5f9406045a1126ce79ae4516699981216d9489ab7b0f",
+    "analysis/brainstem_patterns/estimators.py": "e40ade9642da29ac5d8b30eaa4b788d35d80762961239ff21bd7ed82359f3a4e",
+    "analysis/brainstem_patterns/nulls.py": "66c9763d89f12d84d0868247acb8a1527cf134c30715c94de692d9fbd827b478",
+    "analysis/brainstem_patterns/reference_checks.py": "1694fabcf0cfc8789e88040a2328837b3e6263d9c45217da828058c49ffa15b7",
+    "analysis/brainstem_patterns/windows.py": "0e6829412df969f575a149f55702502ada32ce22f6c9b4667bbd20e363cce0ee"
+  }
+}

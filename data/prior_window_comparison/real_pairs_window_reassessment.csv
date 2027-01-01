@@ -1,0 +1,6 @@
+cluster_A,cluster_B,original_p,sample_box_p,sample_box_matched_p,enlarged_box_p,decision_changed_on_sample_box,decision_changed_on_enlarged_box,interpretation
+3,127,0.015,0.038,0.044,0.133,False,True,window-sensitive
+2,137,0.013,0.024,0.022,0.003,False,False,decision stable on these windows; the p-value still moves
+51,70,0.09,0.095,0.126,0.116,False,False,decision stable on these windows; the p-value still moves
+43,74,0.17,0.497,0.317,0.162,False,False,decision stable on these windows; the p-value still moves
+19,37,0.004,0.002,0.002,0.001,False,False,decision stable on these windows; the p-value still moves

@@ -1,0 +1,11 @@
+# Analysis and figure generation.
+numpy>=1.24,<2
+pandas>=2.0,<3
+scipy>=1.11,<2
+matplotlib>=3.7,<4
+Pillow>=9,<13
+
+# Notebook runtime. JupyterLab provides the browser interface.
+ipython>=8,<10
+ipykernel>=6,<8
+jupyterlab>=4.0,<5

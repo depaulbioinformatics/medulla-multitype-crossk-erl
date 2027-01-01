@@ -1,0 +1,10 @@
+configuration,outcome,independent_realizations,count,fraction,wilson_95_lower,wilson_95_upper
+independent,toroidal_shift,200,10,0.05,0.02738264560076392,0.08957814813877599
+independent,random_label,200,8,0.04,0.020405632066152302,0.07693206820093294
+independent,decision_disagreement,200,12,0.06,0.034652194254331865,0.10193169295766272
+clustered_colocated,toroidal_shift,200,200,1.0,0.9811546736227335,1.0
+clustered_colocated,random_label,200,10,0.05,0.02738264560076392,0.08957814813877599
+clustered_colocated,decision_disagreement,200,190,0.95,0.910421851861224,0.9726173543992361
+separated,toroidal_shift,200,0,0.0,0.0,0.018845326377266575
+separated,random_label,200,200,1.0,0.9811546736227335,1.0
+separated,decision_disagreement,200,200,1.0,0.9811546736227335,1.0

@@ -1,0 +1,24 @@
+{
+  "profile": "full",
+  "status": "full_profile_complete",
+  "configurations": 12,
+  "reference_model_runs": 24,
+  "n_simulations_per_model": 999,
+  "edge_samples": 500,
+  "n_points_per_population": 80,
+  "generator_seed": 42,
+  "radius_count": 20,
+  "spatial_units": "synthetic generator units, not tissue millimetres",
+  "output_root": "results/controlled/single_realization/full_all_12_seed_42",
+  "original_source_fingerprints": {
+    "analysis/brainstem_patterns/toys.py": "ff96c5f34e300407370a5f9406045a1126ce79ae4516699981216d9489ab7b0f",
+    "analysis/brainstem_patterns/overlap_family.py": "d3bdd0b98819fff9080b8d84d9956496cbc8bdfb6c2aaf9ddb3c4782b6d7ab2c",
+    "analysis/brainstem_patterns/estimators.py": "e40ade9642da29ac5d8b30eaa4b788d35d80762961239ff21bd7ed82359f3a4e",
+    "analysis/brainstem_patterns/nulls.py": "66c9763d89f12d84d0868247acb8a1527cf134c30715c94de692d9fbd827b478",
+    "analysis/brainstem_patterns/reference_checks.py": "1694fabcf0cfc8789e88040a2328837b3e6263d9c45217da828058c49ffa15b7"
+  },
+  "caveats": [
+    "Random labelling and toroidal shifting test different hypotheses.",
+    "Centered sign is relative to ball volume, not shift significance."
+  ]
+}

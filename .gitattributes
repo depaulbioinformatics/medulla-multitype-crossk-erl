@@ -1,0 +1,4 @@
+# Preserve supplied CSV bytes and checksums; avoid treating CRLF as trailing spaces.
+*.csv -text -diff
+*.npz binary
+*.png binary

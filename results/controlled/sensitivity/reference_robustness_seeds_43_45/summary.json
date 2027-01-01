@@ -1,0 +1,12 @@
+{
+  "independent_seeds": [
+    43,
+    44,
+    45
+  ],
+  "cases_per_seed": 5,
+  "model_tests": 30,
+  "n_simulations_per_model": 999,
+  "edge_samples": 500,
+  "status": "independent-realization spot check; too few seeds for rejection-rate claims"
+}
