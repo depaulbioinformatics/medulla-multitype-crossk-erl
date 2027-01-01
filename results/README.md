@@ -1,7 +1,6 @@
 # Numerical results and figures
 
-This directory contains the included numerical outputs used by the notebooks and figure scripts. Analysis stages can recalculate them in place. Intermediate per-pair shift curves and checkpoints from a full neuronal rerun are ignored by Git.
-
+This directory contains the included numerical outputs used by the notebooks and figure scripts. Analysis stages can recalculate them in place. 
 | Folder | Contents |
 | --- | --- |
 | `controlled/single_realization/` | Twelve seed-42 configurations and both 999-randomization reference-model tests |
